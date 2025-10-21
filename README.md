@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am a passionate web developer with 2 years of professional experience and 7 years of hobby development. I enjoy creating efficient and innovative solutions, and I'm constantly learning and expanding my skill set.
+I am a passionate web developer with 3 years of professional experience and 7 years of hobby development. I enjoy creating efficient and innovative solutions, and I'm constantly learning and expanding my skill set.
 
 ## Connect with me:
 
