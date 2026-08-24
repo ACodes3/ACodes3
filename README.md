@@ -1,4 +1,3 @@
-```md
 <div align="center">
 
 # Hi there, I'm Aspasija Cvetkoska 👋
@@ -98,5 +97,4 @@ I am a passionate web developer with 3 years of professional experience and 7 ye
 
 - LinkedIn: [aspasija-cvetkoska](https://www.linkedin.com/in/aspasija-cvetkoska/)
 - Website: [aspasija.com](https://www.aspasija.com/)
-```
 
