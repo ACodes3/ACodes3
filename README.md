@@ -6,7 +6,7 @@
 
 Passionate about building clean, efficient, and user-focused web applications.
 
-3 years of professional experience • 7 years of hobby development
+4 years of professional experience • 8 years of hobby development
 
 <br>
 
